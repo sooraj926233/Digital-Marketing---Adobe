@@ -1,5 +1,9 @@
 # Sooraj Paper Bags — Adobe Digital Marketing Campaign
 
+<p align="center">
+  <img src="assets/sooraj-paper-bags-logo.svg" alt="Sooraj Paper Bags logo" width="720">
+</p>
+
 This repository contains the proposed 30-day digital marketing campaign for **Sooraj Paper Bags**, prepared as the Adobe Digital Marketing Campaign project.
 
 ## Project files
@@ -8,6 +12,7 @@ This repository contains the proposed 30-day digital marketing campaign for **So
 - [30-day content calendar](CONTENT_CALENDAR.csv) — daily content themes, suggested captions, funnel stage and format.
 - [Landing page concept](landing-page.html) — responsive draft page; replace placeholders with verified business details before publishing.
 - [KPI tracker template](KPI_TRACKER.csv) — fields for weekly campaign performance and lead quality.
+- [Brand logo](assets/sooraj-paper-bags-logo.svg) — scalable SVG logo for the Sooraj Paper Bags brand.
 
 ## Important project note
 This is an academic campaign proposal, not a live advertising account. Budget, targets and market assumptions are planning estimates. Confirm actual product specifications, paper GSM, sizes, prices, minimum order quantity, stock, production capacity, delivery area, contact details and claims before publishing any advertisement. Do not report planned targets as achieved results.
