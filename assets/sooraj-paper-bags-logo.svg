@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Sooraj Paper Bags</title>
+  <desc id="desc">Eco-friendly paper bags and sustainable packaging solutions logo.</desc>
+  <rect width="1200" height="500" rx="28" fill="#fbf5e8"/>
+  <g transform="translate(70 62)">
+    <path d="M72 130 L112 98 L340 98 L378 130 L354 348 Q350 370 328 370 L112 370 Q90 370 86 348 Z" fill="#c99552" stroke="#5b351d" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M112 98 L340 98 L378 130 L145 130 Z" fill="#e0b777" stroke="#5b351d" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M155 104 C155 10 295 10 295 104" fill="none" stroke="#5b351d" stroke-width="15" stroke-linecap="round"/>
+    <path d="M181 105 C181 38 270 38 270 105" fill="none" stroke="#5b351d" stroke-width="10" stroke-linecap="round"/>
+    <path d="M220 285 C150 232 163 168 254 145 C255 213 247 260 220 285Z" fill="#1e6a36"/>
+    <path d="M220 283 C224 233 238 196 254 145" fill="none" stroke="#f5e8ce" stroke-width="7" stroke-linecap="round"/>
+    <path d="M290 90 C302 28 366 6 416 18 C396 79 354 111 290 90Z" fill="#1e6a36"/>
+    <path d="M292 89 C333 57 366 35 416 18" fill="none" stroke="#f5e8ce" stroke-width="6" stroke-linecap="round"/>
+    <path d="M54 200 C-8 280 25 388 142 405 C250 420 365 387 420 314" fill="none" stroke="#1e6a36" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="520" y="235" font-size="112" font-weight="800" letter-spacing="3" fill="#124b27">SOORAJ</text>
+    <text x="526" y="330" font-size="66" font-weight="700" letter-spacing="14" fill="#5b351d">PAPER BAGS</text>
+    <path d="M525 365 H1115" stroke="#1e6a36" stroke-width="5"/>
+    <text x="525" y="420" font-size="27" font-style="italic" fill="#124b27">Eco-friendly paper bags | Sustainable packaging solutions</text>
+  </g>
+</svg>
