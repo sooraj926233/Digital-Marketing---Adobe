@@ -6,6 +6,16 @@
 
 This repository contains the proposed 30-day digital marketing campaign for **Sooraj Paper Bags**, prepared as the Adobe Digital Marketing Campaign project.
 
+## Campaign dashboard
+
+<p align="center">
+  <a href="dashboard.html"><img src="assets/dashboard-preview.svg" alt="Sooraj Paper Bags campaign dashboard sample preview" width="100%"></a>
+</p>
+
+[Open the interactive dashboard](dashboard.html) · [View dashboard source code](dashboard.html) · [View preview image](assets/dashboard-preview.svg)
+
+> **Please note:** This is a sample academic planning dashboard based on the proposed ₹30,000 budget and campaign targets in the campaign plan. The KPI tracker is currently empty, so the figures shown are targets/allocations—not actual ad spend, reach, leads, orders or revenue.
+
 ## Project files
 - [Campaign plan](CAMPAIGN_PLAN.md) — brand, objectives, audience, STP, channel strategy, funnel, SEO, ads, budget, KPIs, risks and launch plan.
 - [Ad copies and keyword plan](AD_COPIES_AND_KEYWORDS.md) — Google Search, Meta and LinkedIn copy plus keyword themes.
